@@ -5,8 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TweetyKids International School – Merits Academy</title>
   <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,600;1,700;1,800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600;1,700;1,800&display=swap"
     rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
   />
   <style>
 
@@ -16,14 +20,14 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
-      font-family: 'Poppins', sans-serif;
+      font-family: 'Inter', sans-serif;
       background: #ffffff;
       color: #1a1a1a;
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
     }
     img { display: block; max-width: 100%; }
-    button { font-family: 'Poppins', sans-serif; cursor: pointer; }
+    button { font-family: 'Inter', sans-serif; cursor: pointer; }
 
 
     /* ─────────────────────────────────────────────
@@ -42,7 +46,7 @@
       justify-content: space-between;
     }
     .nav-logo {
-      height: 54px;
+      height: 62px;
       width: auto;
       object-fit: contain;
     }
@@ -61,34 +65,31 @@
 
 
     /* ─────────────────────────────────────────────
-    /* HERO */
+       HERO
+    ───────────────────────────────────────────── */
     .hero {
       background: #ffffff;
       padding-top: 40px;
       text-align: center;
     }
-
     .hero-h1 {
       font-size: 58px;
-      font-weight: 400;
+      font-weight: 700;
       color: #111111;
-      line-height: 1.02;
+      line-height: 1.08;
       letter-spacing: -2px;
       margin: 0 auto 30px;
       max-width: 760px;
     }
-
     .hero-h1 em {
       font-style: italic;
-      font-weight: 500;
+      font-weight: 700;
     }
-
     .hero-imgbox {
       position: relative;
       width: 100%;
       overflow: visible;
     }
-
     .hero-img {
       width: 100%;
       height: auto;
@@ -101,49 +102,20 @@
       top: -34px;
       right: 70px;
       z-index: 10;
-
       width: 120px;
       height: 120px;
       border-radius: 50%;
-
       background: #F4D400;
-
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-
       box-shadow: 0 6px 18px rgba(0,0,0,0.18);
     }
-
-    .b-num {
-      font-size: 46px;
-      font-weight: 700;
-      line-height: 1;
-      color: #111;
-    }
-
-    .b-yrs {
-      font-size: 14px;
-      font-weight: 500;
-      line-height: 1;
-      margin-top: 2px;
-      letter-spacing: 1px;
-    }
-
-    .b-of {
-      font-size: 10px;
-      margin-top: 3px;
-      line-height: 1;
-    }
-
-    .b-exc {
-      font-size: 10px;
-      font-weight: 600;
-      line-height: 1;
-      margin-top: 2px;
-      letter-spacing: 0.5px;
-    }
+    .b-num  { font-size: 46px; font-weight: 700; line-height: 1; color: #111; }
+    .b-yrs  { font-size: 14px; font-weight: 500; line-height: 1; margin-top: 2px; letter-spacing: 1px; }
+    .b-of   { font-size: 10px; margin-top: 3px; line-height: 1; }
+    .b-exc  { font-size: 10px; font-weight: 600; line-height: 1; margin-top: 2px; letter-spacing: 0.5px; }
 
     /* OVERLAY */
     .hero-overlay {
@@ -151,25 +123,20 @@
       left: 70px;
       right: 70px;
       bottom: 42px;
-
       display: flex;
       justify-content: space-between;
       align-items: flex-end;
-
       padding: 0;
-
       background: transparent;
     }
-
     .ho-left h2 {
       font-size: 52px;
-      font-weight: 600;
+      font-weight: 700;
       line-height: 0.95;
       color: #ffffff;
       margin-bottom: 18px;
       letter-spacing: -2px;
     }
-
     .ho-left p {
       font-size: 17px;
       color: rgba(255,255,255,0.92);
@@ -177,68 +144,49 @@
       max-width: 500px;
     }
 
-    /* BUTTONS */
+    /* CTA BUTTONS */
     .ho-btns {
       display: flex;
-      gap: 18px;
+      gap: 14px;
       align-items: center;
     }
-
     .btn-wh,
     .btn-pk {
-      height: 58px;
+      height: 56px;
       border-radius: 10px;
       border: none;
-
       display: flex;
       align-items: center;
-      justify-content: center;
-
-      font-size: 15px;
-      font-weight: 500;
-
-      padding: 0 22px;
-
-      box-shadow: 0 4px 14px rgba(0,0,0,0.14);
-    }
-
-    .btn-wh {
-      background: #ffffff;
-      color: #111111;
-      min-width: 215px;
-    }
-
-    .btn-pk {
-      background: #ffffff;
-      color: #111111;
-      min-width: 250px;
-
       justify-content: space-between;
-      gap: 14px;
+      gap: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 0 18px;
+      background: #ffffff;
+      color: #111111;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.14);
+      min-width: 210px;
     }
-
     .pk-arr {
-      width: 28px;
-      height: 28px;
+      width: 30px;
+      height: 30px;
       border-radius: 50%;
-
       background: #E91E8C;
       color: white;
-
       display: flex;
       align-items: center;
       justify-content: center;
-
-      font-size: 14px;
+      font-size: 15px;
       flex-shrink: 0;
     }
 
 
     /* ─────────────────────────────────────────────
        GRADES + FEATURES
+       Background: very light pink tint (matches Figma)
     ───────────────────────────────────────────── */
     .grades-sec {
-      background: #F5F5F5;
+      background: #FFF0F7;
       padding: 72px 40px 80px;
       text-align: center;
     }
@@ -255,43 +203,48 @@
       font-weight: 800;
       color: #111111;
       line-height: 1.15;
-      margin-bottom: 52px;
+      margin-bottom: 48px;
     }
+
+    /* BOXED CARD GRID */
     .feat-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      row-gap: 36px;
-      column-gap: 20px;
-      max-width: 900px;
+      row-gap: 14px;
+      column-gap: 14px;
+      max-width: 960px;
       margin: 0 auto;
     }
     .feat-card {
       display: flex;
-      flex-direction: column;
+      flex-direction: row;
       align-items: center;
       gap: 12px;
+      border: 1.5px solid #E91E8C;
+      border-radius: 10px;
+      padding: 12px 14px;
+      background: #ffffff;
+      text-align: left;
     }
     .feat-circle {
-      width: 76px;
-      height: 76px;
+      width: 48px;
+      height: 48px;
       border-radius: 50%;
       background: #E91E8C;
-      overflow: hidden;
-      isolation: isolate;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       flex-shrink: 0;
     }
-    .feat-circle img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      mix-blend-mode: screen;
+    .feat-circle i {
+      font-size: 20px;
+      color: #ffffff;
     }
     .feat-lbl {
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 600;
       color: #333333;
-      text-align: center;
-      line-height: 1.5;
+      line-height: 1.4;
     }
 
 
@@ -304,7 +257,7 @@
     }
     .sec-h2 {
       font-size: 36px;
-      font-weight: 700;
+      font-weight: 800;
       color: #111111;
       text-align: center;
       line-height: 1.22;
@@ -318,53 +271,60 @@
       margin: 0 auto 56px;
       line-height: 1.78;
     }
-
     .campus-cols {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 32px;
       max-width: 1100px;
       margin: 0 auto;
-      align-items: start;
+      align-items: stretch;
     }
 
-    /* Belief card */
+    /* Belief card — stretches to match photo grid height */
     .belief-card {
-      background: #D4EAF8;
+      background: #EBF5FB;
+      border: 2px solid #1565C0;
       border-radius: 18px;
       padding: 40px 32px 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      height: 100%;
     }
     .belief-card h3 {
-      font-size: 21px;
+      font-size: 22px;
       font-weight: 700;
-      color: #E91E8C;
-      line-height: 1.5;
+      font-style: normal;
+      color: #0D3B66;
+      line-height: 1.45;
       margin-bottom: 24px;
     }
     .tag-row {
-      display: flex;
-      flex-wrap: wrap;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
       gap: 12px;
       margin-bottom: 26px;
     }
     .tag {
-      padding: 7px 22px;
+      padding: 10px 0;
       border-radius: 40px;
       font-size: 13px;
       font-weight: 600;
-      border: 2px solid;
+      border: 1.5px solid;
+      text-align: center;
+      width: 100%;
     }
-    .t-safe { border-color: #2E7D32; color: #2E7D32; }
-    .t-seen { border-color: #1565C0; color: #1565C0; }
-    .t-enc  { border-color: #E65100; color: #E65100; }
-    .t-ins  { border-color: #6A1B9A; color: #6A1B9A; }
+    .t-safe { border-color: #2E7D32; color: #2E7D32; background: rgba(46,125,50,0.08); }
+    .t-seen { border-color: #1565C0; color: #1565C0; background: rgba(21,101,192,0.08); }
+    .t-enc  { border-color: #E65100; color: #E65100; background: rgba(230,81,0,0.08); }
+    .t-ins  { border-color: #6A1B9A; color: #6A1B9A; background: rgba(106,27,154,0.08); }
     .belief-card p {
       font-size: 13px;
       color: #444444;
       line-height: 1.72;
     }
 
-    /* 3-photo grid: top full-width + 2 below */
+    /* 3-photo grid */
     .campus-imgs {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -386,7 +346,7 @@
     ───────────────────────────────────────────── */
     .beyond-sec {
       background: #ffffff;
-      padding: 80px 40px;
+      padding: 80px 40px 60px;
       border-top: 1px solid #F0F0F0;
     }
     .beyond-cols {
@@ -436,6 +396,36 @@
 
 
     /* ─────────────────────────────────────────────
+       TRANSPORTATION SECTION
+    ───────────────────────────────────────────── */
+    .transport-sec {
+      background: #ffffff;
+      padding: 60px 40px 80px;
+    }
+    .transport-cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      max-width: 1100px;
+      margin: 0 auto;
+      align-items: center;
+    }
+    .transport-text h2 {
+      font-size: 44px;
+      font-weight: 800;
+      color: #111111;
+      line-height: 1.18;
+      letter-spacing: -1px;
+    }
+    .transport-photo img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 14px;
+    }
+
+
+    /* ─────────────────────────────────────────────
        SAFETY SECTION
     ───────────────────────────────────────────── */
     .safety-sec {
@@ -466,7 +456,7 @@
       max-width: 820px;
       margin: 0 auto;
     }
-    .pipe { color: #bbbbbb; font-weight: 400; margin: 0 8px; }
+    .pipe { color: #111111; font-weight: 400; margin: 0 8px; }
 
 
     /* ─────────────────────────────────────────────
@@ -479,18 +469,18 @@
     }
     .form-sec h2 {
       font-size: 36px;
-      font-weight: 800;
+      font-weight: 700;
       color: #ffffff;
       line-height: 1.25;
       margin-bottom: 12px;
     }
     .form-links {
       font-size: 13px;
-      color: rgba(255,255,255,0.82);
+      color: rgba(255,255,255,0.9);
       line-height: 1.6;
       margin-bottom: 40px;
     }
-    .form-links .pipe { color: rgba(255,255,255,0.35); margin: 0 6px; }
+    .form-links .pipe { color: rgba(255,255,255,0.75); margin: 0 6px; }
 
     .visit-form {
       max-width: 700px;
@@ -508,10 +498,10 @@
     .visit-form textarea {
       width: 100%;
       padding: 15px 18px;
-      border: 1.5px solid rgba(255,255,255,0.28);
+      border: 1.5px solid rgba(255,255,255,0.35);
       border-radius: 8px;
-      background: rgba(255,255,255,0.14);
-      font-family: 'Poppins', sans-serif;
+      background: rgba(255,255,255,0.15);
+      font-family: 'Inter', sans-serif;
       font-size: 13px;
       color: #ffffff;
       outline: none;
@@ -519,25 +509,41 @@
     }
     .visit-form input::placeholder,
     .visit-form textarea::placeholder {
-      color: rgba(255,255,255,0.60);
+      color: rgba(255,255,255,0.65);
     }
     .visit-form input:focus,
     .visit-form textarea:focus {
-      border-color: rgba(255,255,255,0.70);
+      border-color: rgba(255,255,255,0.75);
       background: rgba(255,255,255,0.22);
     }
-    .visit-form input[type="date"],
-    .visit-form input[type="time"] { color-scheme: dark; }
     .visit-form textarea { resize: vertical; min-height: 112px; }
 
+    /* date-field wrapper */
+    .date-wrap {
+      position: relative;
+      display: block;
+    }
+    .date-wrap input { padding-right: 44px; }
+    .date-wrap .cal-ico {
+      position: absolute;
+      right: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 17px;
+      height: 17px;
+      color: rgba(255,255,255,0.65);
+      pointer-events: none;
+    }
+
+    /* Submit button — rectangular corners, auto width */
     .btn-submit {
-      margin-top: 12px;
+      margin-top: 16px;
       background: #FFD700;
       color: #111111;
       border: none;
       border-radius: 8px;
       padding: 16px 56px;
-      font-size: 15px;
+      font-size: 14px;
       font-weight: 700;
       letter-spacing: 1.5px;
       text-transform: uppercase;
@@ -546,38 +552,19 @@
     .btn-submit:hover  { background: #e6c200; }
     .btn-submit:active { transform: scale(0.98); }
 
-    /* date-field wrapper with trailing calendar icon */
-    .date-wrap {
-      position: relative;
-      display: block;
-    }
-    .date-wrap input {
-      padding-right: 44px;
-    }
-    .date-wrap .cal-ico {
-      position: absolute;
-      right: 14px;
-      top: 50%;
-      transform: translateY(-50%);
-      width: 17px;
-      height: 17px;
-      color: rgba(255,255,255,0.58);
-      pointer-events: none;
-      flex-shrink: 0;
-    }
-
 
     /* ─────────────────────────────────────────────
        RESPONSIVE  ≤ 1080px
     ───────────────────────────────────────────── */
     @media (max-width: 1080px) {
-      .navbar    { padding: 0 32px; }
-      .hero-h1   { font-size: 40px; }
-      .grades-h2 { font-size: 30px; }
-      .sec-h2    { font-size: 30px; }
-      .safety-sec h2 { font-size: 34px; }
-      .form-sec h2   { font-size: 30px; }
-      .ho-left h2    { font-size: 36px; }
+      .navbar            { padding: 0 32px; }
+      .hero-h1           { font-size: 40px; }
+      .grades-h2         { font-size: 30px; }
+      .sec-h2            { font-size: 30px; }
+      .safety-sec h2     { font-size: 34px; }
+      .form-sec h2       { font-size: 30px; }
+      .ho-left h2        { font-size: 36px; }
+      .transport-text h2 { font-size: 34px; }
     }
 
 
@@ -588,12 +575,11 @@
 
       /* ── NAVBAR ── */
       .navbar    { padding: 0 20px; height: 60px; }
-      .nav-logo  { height: 44px; }
+      .nav-logo  { height: 46px; }
       .btn-apply { padding: 10px 20px; font-size: 13px; }
 
       /* ── HERO ── */
       .hero { padding-top: 24px; }
-
       .hero-h1 {
         font-size: 26px;
         letter-spacing: -1px;
@@ -601,19 +587,13 @@
         padding: 0 20px;
         max-width: 100%;
       }
-
-      /* Taller image so the gradient overlay sits comfortably over content */
       .hero-img {
         height: 520px;
         object-fit: cover;
         object-position: center top;
       }
-
-      /* ── KEY FIX: override base left/right/bottom ── */
       .hero-overlay {
-        left: 0;
-        right: 0;
-        bottom: 0;
+        left: 0; right: 0; bottom: 0;
         flex-direction: column;
         align-items: flex-start;
         gap: 16px;
@@ -623,101 +603,68 @@
           rgba(0,0,0,0.60) 60%,
           transparent 100%);
       }
-
       .ho-left h2 {
         font-size: 22px;
         letter-spacing: -0.5px;
         line-height: 1.2;
         margin-bottom: 10px;
       }
-
-      .ho-left p {
-        font-size: 13px;
-        max-width: 100%;
-      }
-
-      .ho-btns {
-        flex-direction: column;
-        gap: 10px;
-        width: 100%;
-      }
-
-      /* Remove fixed min-width; let buttons fill the container */
+      .ho-left p  { font-size: 13px; max-width: 100%; }
+      .ho-btns    { flex-direction: column; gap: 10px; width: 100%; }
       .btn-wh,
-      .btn-pk {
-        min-width: 0;
-        width: 100%;
-        height: 50px;
-        font-size: 14px;
-        padding: 0 18px;
-      }
+      .btn-pk     { min-width: 0; width: 100%; height: 50px; font-size: 13px; padding: 0 18px; }
 
       /* ── BADGE ── */
-      .badge13 {
-        width: 76px;
-        height: 76px;
-        right: 16px;
-        top: -16px;
-      }
-      .b-num  { font-size: 28px; }
-      .b-yrs  { font-size: 11px; }
+      .badge13    { width: 76px; height: 76px; right: 16px; top: -16px; }
+      .b-num      { font-size: 28px; }
+      .b-yrs      { font-size: 11px; }
       .b-of,
-      .b-exc  { font-size: 9px; }
+      .b-exc      { font-size: 9px; }
 
       /* ── GRADES ── */
       .grades-sec { padding: 52px 20px 60px; }
-      .grades-h2  { font-size: 20px; margin-bottom: 36px; letter-spacing: 0; }
-      .feat-grid  {
-        grid-template-columns: repeat(2, 1fr);
-        row-gap: 28px;
-        column-gap: 16px;
-      }
+      .grades-h2  { font-size: 20px; margin-bottom: 32px; letter-spacing: 0; }
+      .feat-grid  { grid-template-columns: repeat(2, 1fr); row-gap: 10px; column-gap: 10px; }
+      .feat-circle { width: 40px; height: 40px; }
+      .feat-circle i { font-size: 16px; }
+      .feat-lbl   { font-size: 11px; }
 
       /* ── CAMPUS ── */
       .campus-sec  { padding: 52px 20px; }
       .campus-cols { grid-template-columns: 1fr; }
       .sec-h2      { font-size: 24px; }
       .sec-desc    { font-size: 13px; margin-bottom: 36px; }
-
-      .belief-card         { padding: 28px 22px 24px; text-align: center; }
-      .belief-card h3      { font-size: 18px; }
+      .belief-card          { padding: 28px 22px 24px; text-align: center; }
+      .belief-card h3       { font-size: 18px; }
       .belief-card .tag-row { justify-content: center; }
-      .belief-card p       { text-align: center; }
-
-      .ci-top img          { height: 180px; }
-      .campus-imgs img     { height: 150px; }
+      .belief-card p        { text-align: center; }
+      .ci-top img           { height: 180px; }
+      .campus-imgs img      { height: 150px; }
 
       /* ── BEYOND ── */
-      .beyond-sec  { padding: 52px 20px; }
-      .beyond-cols { grid-template-columns: 1fr; gap: 28px; }
+      .beyond-sec   { padding: 52px 20px 40px; }
+      .beyond-cols  { grid-template-columns: 1fr; gap: 28px; }
       .beyond-photo img { height: 240px; }
       .beyond-text h3   { font-size: 18px; }
+
+      /* ── TRANSPORT ── */
+      .transport-sec       { padding: 40px 20px 52px; }
+      .transport-cols      { grid-template-columns: 1fr; gap: 28px; }
+      .transport-text h2   { font-size: 28px; }
+      .transport-photo img { height: 220px; }
 
       /* ── SAFETY ── */
       .safety-sec    { padding: 56px 20px; }
       .safety-sec h2 { font-size: 26px; }
       .safety-sub    { font-size: 13px; }
-
-      /* Stack safety items vertically on very narrow screens */
-      .safety-items {
-        font-size: 13px;
-        line-height: 2.0;
-      }
+      .safety-items  { font-size: 13px; line-height: 2.0; }
 
       /* ── FORM ── */
       .form-sec    { padding: 52px 20px 60px; }
       .form-sec h2 { font-size: 26px; }
       .form-links  { font-size: 12px; }
-
-      /* All form rows become single-column */
-      .frow { grid-template-columns: 1fr; gap: 12px; }
-
-      .btn-submit {
-        width: 100%;
-        padding: 16px 24px;
-        font-size: 14px;
-        letter-spacing: 1px;
-      }
+      .frow        { grid-template-columns: 1fr; gap: 12px; }
+      .btn-submit  { width: 100%; padding: 16px 24px; font-size: 14px; letter-spacing: 1px; }
     }
 
 
@@ -725,31 +672,25 @@
        RESPONSIVE  ≤ 480px  — SMALL PHONES
     ───────────────────────────────────────────── */
     @media (max-width: 480px) {
-      .hero-h1    { font-size: 22px; padding: 0 16px; }
-      .hero-img   { height: 460px; }
-
-      .ho-left h2 { font-size: 19px; }
-      .ho-left p  { font-size: 12px; }
-
-      .grades-h2  { font-size: 17px; }
-      .eyebrow    { font-size: 11px; letter-spacing: 2px; }
-
-      .feat-grid   { column-gap: 10px; row-gap: 22px; }
-      .feat-circle { width: 62px; height: 62px; }
-      .feat-lbl    { font-size: 11px; }
-
-      .sec-h2      { font-size: 21px; }
-      .belief-card h3 { font-size: 16px; }
-      .tag         { padding: 5px 14px; font-size: 12px; }
-
-      .safety-sec h2  { font-size: 22px; }
-      .safety-items   { font-size: 12px; }
-
-      /* Hide pipes and stack items as block on very small phones */
+      .hero-h1         { font-size: 22px; padding: 0 16px; }
+      .hero-img        { height: 460px; }
+      .ho-left h2      { font-size: 19px; }
+      .ho-left p       { font-size: 12px; }
+      .grades-h2       { font-size: 17px; }
+      .eyebrow         { font-size: 11px; letter-spacing: 2px; }
+      .feat-grid       { column-gap: 8px; row-gap: 8px; }
+      .feat-circle     { width: 36px; height: 36px; }
+      .feat-circle i   { font-size: 14px; }
+      .feat-lbl        { font-size: 10px; }
+      .sec-h2          { font-size: 21px; }
+      .belief-card h3  { font-size: 16px; }
+      .tag             { padding: 5px 14px; font-size: 12px; }
+      .transport-text h2  { font-size: 24px; }
+      .safety-sec h2   { font-size: 22px; }
+      .safety-items    { font-size: 12px; }
       .safety-items .pipe { display: none; }
-
-      .form-sec h2 { font-size: 22px; }
-      .btn-submit  { font-size: 13px; letter-spacing: 0.8px; }
+      .form-sec h2     { font-size: 22px; }
+      .btn-submit      { font-size: 13px; letter-spacing: 0.8px; }
     }
 
   </style>
@@ -782,7 +723,6 @@
 
   <div class="hero-imgbox">
 
-    <!-- 13+ YEARS badge – floats above top-right of photo -->
     <div class="badge13">
       <span class="b-num">13+</span>
       <span class="b-yrs">YEARS</span>
@@ -790,14 +730,12 @@
       <span class="b-exc">EXCELLENCE</span>
     </div>
 
-    <!-- Graduation group photo -->
     <img
       class="hero-img"
       src="images/img_1_6_4096x2732.jpeg"
       alt="TweetyKids International School 13th Graduation Ceremony"
     />
 
-    <!-- Bottom overlay with CTA -->
     <div class="hero-overlay">
       <div class="ho-left">
         <h2>Admissions Open for<br />Academic Year 2026–27</h2>
@@ -807,9 +745,12 @@
         </p>
       </div>
       <div class="ho-btns">
-        <button class="btn-wh">Book a Campus Visit</button>
+        <button class="btn-wh">
+          Book a Campus Visit
+          <span class="pk-arr">&#8594;</span>
+        </button>
         <button class="btn-pk">
-          Speak With<br />Admission Counselor
+          Speak With Admission Counselor
           <span class="pk-arr">&#8594;</span>
         </button>
       </div>
@@ -829,59 +770,43 @@
   <div class="feat-grid">
 
     <div class="feat-card">
-      <div class="feat-circle">
-        <img src="images/img_1_7_650x650.jpeg" alt="Academic Excellence" />
-      </div>
-      <span class="feat-lbl">Academic<br />Excellence</span>
+      <div class="feat-circle"><i class="fas fa-graduation-cap"></i></div>
+      <span class="feat-lbl">Academic Excellence</span>
     </div>
 
     <div class="feat-card">
-      <div class="feat-circle">
-        <img src="images/img_1_8_650x650.jpeg" alt="Concept Based Learning" />
-      </div>
-      <span class="feat-lbl">Concept Based<br />Learning</span>
+      <div class="feat-circle"><i class="fas fa-lightbulb"></i></div>
+      <span class="feat-lbl">Concept-Based Learning</span>
     </div>
 
     <div class="feat-card">
-      <div class="feat-circle">
-        <img src="images/img_1_9_650x650.jpeg" alt="Skill Development" />
-      </div>
-      <span class="feat-lbl">Skill<br />Development</span>
+      <div class="feat-circle"><i class="fas fa-gears"></i></div>
+      <span class="feat-lbl">Skill Development</span>
     </div>
 
     <div class="feat-card">
-      <div class="feat-circle">
-        <img src="images/img_1_10_650x650.jpeg" alt="Future Ready Students" />
-      </div>
-      <span class="feat-lbl">Future Ready<br />Students</span>
+      <div class="feat-circle"><i class="fas fa-rocket"></i></div>
+      <span class="feat-lbl">Future-Ready Students</span>
     </div>
 
     <div class="feat-card">
-      <div class="feat-circle">
-        <img src="images/img_1_11_650x650.jpeg" alt="Technology Enabled Education" />
-      </div>
-      <span class="feat-lbl">Technology<br />Enabled Education</span>
+      <div class="feat-circle"><i class="fas fa-laptop-code"></i></div>
+      <span class="feat-lbl">Technology-Enabled Education</span>
     </div>
 
     <div class="feat-card">
-      <div class="feat-circle">
-        <img src="images/img_1_12_650x650.jpeg" alt="Safe and Nurturing Environment" />
-      </div>
-      <span class="feat-lbl">Safe &amp; Nurturing<br />Environment</span>
+      <div class="feat-circle"><i class="fas fa-leaf"></i></div>
+      <span class="feat-lbl">Safe &amp; Nurturing Environment</span>
     </div>
 
     <div class="feat-card">
-      <div class="feat-circle">
-        <img src="images/img_1_15_650x650.jpeg" alt="Student Ratio 1:20" />
-      </div>
-      <span class="feat-lbl">Student ratio<br />1 : 20 each class</span>
+      <div class="feat-circle"><i class="fas fa-users"></i></div>
+      <span class="feat-lbl">Student Ratio 1:20 each class</span>
     </div>
 
     <div class="feat-card">
-      <div class="feat-circle">
-        <img src="images/img_1_16_650x650.jpeg" alt="Indoor and Outdoor Sports" />
-      </div>
-      <span class="feat-lbl">Indoor &amp;<br />Outdoor Sports</span>
+      <div class="feat-circle"><i class="fas fa-person-running"></i></div>
+      <span class="feat-lbl">Indoor &amp; Outdoor Sports</span>
     </div>
 
   </div>
@@ -901,7 +826,7 @@
 
   <div class="campus-cols">
 
-    <!-- LEFT: Belief card -->
+    <!-- LEFT: Belief card — dark blue border, navy heading -->
     <div class="belief-card">
       <h3>We believe children<br />learn best when<br />they feel</h3>
       <div class="tag-row">
@@ -913,13 +838,11 @@
       <p>And that is exactly the environment we strive to create every single day.</p>
     </div>
 
-    <!-- RIGHT: 3 campus photos -->
+    <!-- RIGHT: 3-photo grid -->
     <div class="campus-imgs">
-      <!-- Top: school entrance exterior — full width of right column -->
       <div class="ci-top">
         <img src="images/img_1_3_4096x2731.jpeg" alt="TweetyKids campus entrance" />
       </div>
-      <!-- Bottom row: Tweety Bank classroom display | stage performance -->
       <img src="images/img_1_1_1280x720.jpeg"  alt="Tweety Bank classroom activity" />
       <img src="images/img_1_2_4096x2732.jpeg" alt="Students stage performance" />
     </div>
@@ -940,16 +863,14 @@
 
   <div class="beyond-cols">
 
-    <!-- LEFT: Sports / running track photo -->
     <div class="beyond-photo">
       <img src="images/img_1_14_4096x2731.jpeg" alt="Students running on school track" />
     </div>
 
-    <!-- RIGHT: Learning approach text -->
     <div class="beyond-text">
       <h3>Our learning approach combines:</h3>
       <p class="sub-p">
-        Because every child deserves an education that prepares<br />
+        Because every child deserves an education that prepares
         them for life, not just exams.
       </p>
       <ul class="blist">
@@ -961,6 +882,24 @@
         <li>Creative arts exposure</li>
         <li>Values and discipline</li>
       </ul>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     TRANSPORTATION SECTION
+════════════════════════════════════════════ -->
+<section class="transport-sec">
+  <div class="transport-cols">
+
+    <div class="transport-text">
+      <h2>Transportation<br />Available<br />with GPS Tracker</h2>
+    </div>
+
+    <div class="transport-photo">
+      <img src="images/img_1_13_4096x2731.jpeg" alt="School transportation with GPS tracker" />
     </div>
 
   </div>
